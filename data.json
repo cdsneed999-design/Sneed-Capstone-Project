@@ -13,7 +13,7 @@
             "id": 1766208866174,
             "image": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
             "title": "App 1 Task Tracker",
-            "website_url": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
+            "website_url": "https://flask-app-1-task-tracker-1.onrender.com",
             "github_url": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
             "description": "The Task Tracker is a web-based application built with Flask that allows users to efficiently manage their daily tasks. Users can add new tasks, view the task list in real-time, and delete completed items with a single click. The app stores tasks in a JSON file, demonstrating simple persistent data handling without a database. Its intuitive interface and responsive design make task management straightforward for all users. This project highlights fundamental Flask skills, including routing, template rendering, form handling, and integration of Python logic with HTML, CSS, and user interactions."
         },
@@ -21,7 +21,7 @@
             "id": 1766208947301,
             "image": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
             "title": "App 2 Temp Converter",
-            "website_url": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
+            "website_url": "https://flask-app-2-temp-converter.onrender.com",
             "github_url": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
             "description": "The Temperature Converter is a Flask-based web application designed to quickly and accurately convert temperatures between Celsius and Fahrenheit. Users can input a numeric value, select the conversion direction, and instantly receive the converted temperature. The app demonstrates dynamic form handling, input validation, and template rendering in Flask, providing immediate feedback to the user. Its simple, intuitive interface ensures ease of use for both casual and advanced users. This project highlights Python programming skills, integration with HTML templates, and the ability to create interactive web applications that perform real-time calculations efficiently and reliably."
         },
@@ -29,7 +29,7 @@
             "id": 1766209011864,
             "image": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
             "title": "App 3 Random Joke Generator",
-            "website_url": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
+            "website_url": "https://flask-app-3-random-joke.onrender.com",
             "github_url": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
             "description": "The Random Joke Generator is a fun and interactive Flask web application that displays a new joke each time the page is loaded or the user clicks the \u201cGet Another Joke\u201d button. It uses Python to randomly select jokes from a pre-defined list, demonstrating dynamic content generation and template rendering in Flask. The application highlights core web development skills such as routing, HTML templating, and integrating Python logic with user interfaces. Its simple design ensures an engaging and lightweight experience, making it perfect for showcasing creativity, Flask proficiency, and the ability to build interactive web applications with immediate user feedback."
         }
