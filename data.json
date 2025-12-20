@@ -1,0 +1,37 @@
+{
+    "config": {
+        "name": "Christopher Sneed",
+        "course_number": "CIS2020-001 Intro to Python Programming",
+        "course_description": "This course is an introduction to python programming for business applications.",
+        "profile_info": "My name is Christopher Sneed, and I currently work as the Enterprise Infrastructure Administrator for the County of Merced. In this role, I manage the essential enterprise server infrastructure that supports the county's technological operations.\r\n\r\nI bring a wealth of leadership and technical experience from my twelve years of service in the United States Navy. Throughout my military career, I completed five deployments, most notably serving as the Leading Petty Officer (LPO) for the CC01 and CC02 divisions on the USS Benfold for two years. These roles were pivotal in developing my expertise in managing critical communications and technical divisions within a high-stakes environment.\r\n\r\nIn terms of my academic background, I have earned Associate\u2019s degrees in both Business Administration and Economics. I am currently working toward my Bachelor\u2019s degree in Business Administration with a concentration in Computer Information Systems. This Python programming capstone project serves as a bridge between my extensive operational experience and my advanced studies in information systems.\r\n\r\nIn my personal time, I am a significant movie buff and enjoy watching movies. I also consider myself a grill master and value staying active and frequently spend my free time riding bikes with my wife.",
+        "linkedin": "https://github.com/cdsneed999-design",
+        "theme": "quartz",
+        "profile_image": "/static/project_images/f9d6332e-a306-4b81-af06-4678b81a88be.jpg"
+    },
+    "projects": [
+        {
+            "id": 1766208866174,
+            "image": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
+            "title": "App 1 Task Tracker",
+            "website_url": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
+            "github_url": "https://github.com/cdsneed999-design/flask-app-1-task-tracker",
+            "description": "The Task Tracker is a web-based application built with Flask that allows users to efficiently manage their daily tasks. Users can add new tasks, view the task list in real-time, and delete completed items with a single click. The app stores tasks in a JSON file, demonstrating simple persistent data handling without a database. Its intuitive interface and responsive design make task management straightforward for all users. This project highlights fundamental Flask skills, including routing, template rendering, form handling, and integration of Python logic with HTML, CSS, and user interactions."
+        },
+        {
+            "id": 1766208947301,
+            "image": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
+            "title": "App 2 Temp Converter",
+            "website_url": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
+            "github_url": "https://github.com/cdsneed999-design/flask-app-2-temp-converter",
+            "description": "The Temperature Converter is a Flask-based web application designed to quickly and accurately convert temperatures between Celsius and Fahrenheit. Users can input a numeric value, select the conversion direction, and instantly receive the converted temperature. The app demonstrates dynamic form handling, input validation, and template rendering in Flask, providing immediate feedback to the user. Its simple, intuitive interface ensures ease of use for both casual and advanced users. This project highlights Python programming skills, integration with HTML templates, and the ability to create interactive web applications that perform real-time calculations efficiently and reliably."
+        },
+        {
+            "id": 1766209011864,
+            "image": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
+            "title": "App 3 Random Joke Generator",
+            "website_url": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
+            "github_url": "https://github.com/cdsneed999-design/flask-app-3-random-joke",
+            "description": "The Random Joke Generator is a fun and interactive Flask web application that displays a new joke each time the page is loaded or the user clicks the \u201cGet Another Joke\u201d button. It uses Python to randomly select jokes from a pre-defined list, demonstrating dynamic content generation and template rendering in Flask. The application highlights core web development skills such as routing, HTML templating, and integrating Python logic with user interfaces. Its simple design ensures an engaging and lightweight experience, making it perfect for showcasing creativity, Flask proficiency, and the ability to build interactive web applications with immediate user feedback."
+        }
+    ]
+}
